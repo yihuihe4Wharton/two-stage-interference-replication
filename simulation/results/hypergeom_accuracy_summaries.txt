@@ -1,328 +1,100 @@
-Collected summaries at 2026-05-24 01:13:02
-CONFIG_FILE: /home/mnt/weka/yihuihe/code/network_misspecification/config_main_hypergeom.txt
-BATCH_RDS:    /home/mnt/weka/yihuihe/code/network_misspecification/hypergeom_batch_all_configs.rds
-
-============================================================
-CONFIG ROW: 1
-
-CONFIG PARAMETERS
-  n                 : 500
-
-  n_sims            : 2000
-
-  prob1             : 0.5
-
-  prob0             : 0
-
-  distC             : hypergeom
-
-  probC             : 0.7
-
-  seed              : 123
-
-  output            : hypergeom
-
-  erdos_prop        : 0
-
-  cluster_regime    : 0.66666667
-
-  cluster_num       : 63
-
-  d_tabulate        : 0:38, 1:95, 2:117, 3:95, 4:84, 5:35, 6:22, 7:7, 8:3, 9:4
-
-  neighbor_clusters_tabulate: 0:362, 1:130, 2:8
+Wald per replication | block HAC v1
+============================
+n: 500
+cluster_num: 63
+erdos_prop: 0
+prob0: 0
+prob1: 0.5
 SUMMARY TABLE
-         method    n  rmse   mae ci_oracle ci_est se_est bias_oracle se_oracle
-          leung 2000 0.501 0.404     0.950  0.979  0.562       0.000     0.501
-             md 2000 0.607 0.498     0.842  0.881  0.483      -0.414     0.444
- marginal_Radon 2000 0.425 0.341     0.946  0.988  0.525      -0.007     0.425
-     base_Radon 2000 0.622 0.509     0.847  0.927  0.548      -0.425     0.454
-
-============================================================
-CONFIG ROW: 2
-
-CONFIG PARAMETERS
-  n                 : 1000
-
-  n_sims            : 2000
-
-  prob1             : 0.5
-
-  prob0             : 0
-
-  distC             : hypergeom
-
-  probC             : 0.7
-
-  seed              : 123
-
-  output            : hypergeom
-
-  erdos_prop        : 0
-
-  cluster_regime    : 0.66666667
-
-  cluster_num       : 100
-
-  d_tabulate        : 0:60, 1:171, 2:242, 3:226, 4:148, 5:86, 6:49, 7:15, 8:3
-
-  neighbor_clusters_tabulate: 0:787, 1:204, 2:9
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.5013482 0.4038167 0.9500 0.9585 0.5649250  0.0004385404 0.5014734
+md 2000 0.6065042 0.4979764 0.8415 0.8440 0.4832619 -0.4137108310 0.4436092
+marginal_Radon 2000 0.4245635 0.3411508 0.9460 0.9645 0.5255401 -0.0074162175 0.4246048
+============================
+n: 1000
+cluster_num: 100
+erdos_prop: 0
+prob0: 0
+prob1: 0.5
 SUMMARY TABLE
-         method    n  rmse   mae ci_oracle ci_est se_est bias_oracle se_oracle
-          leung 2000 0.321 0.258     0.952  0.972  0.353      -0.014     0.320
-             md 2000 0.441 0.366     0.796  0.850  0.328      -0.325     0.298
- marginal_Radon 2000 0.272 0.219     0.955  0.985  0.332      -0.011     0.272
-     base_Radon 2000 0.475 0.397     0.797  0.907  0.396      -0.352     0.318
-
-============================================================
-CONFIG ROW: 3
-
-CONFIG PARAMETERS
-  n                 : 2000
-
-  n_sims            : 2000
-
-  prob1             : 0.5
-
-  prob0             : 0
-
-  distC             : hypergeom
-
-  probC             : 0.7
-
-  seed              : 123
-
-  output            : hypergeom
-
-  erdos_prop        : 0
-
-  cluster_regime    : 0.66666667
-
-  cluster_num       : 159
-
-  d_tabulate        : 0:136, 1:322, 2:433, 3:426, 4:336, 5:182, 6:102, 7:48, 8:11, 9:4
-
-  neighbor_clusters_tabulate: 0:1561, 1:412, 2:25, 3:2
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.3206950 0.2582129 0.9515 0.9675 0.3545289 -0.01378550 0.3204787
+md 2000 0.4409713 0.3662609 0.7965 0.8270 0.3282203 -0.32478964 0.2983486
+marginal_Radon 2000 0.2724761 0.2185041 0.9545 0.9830 0.3322816 -0.01134668 0.2723078
+============================
+n: 2000
+cluster_num: 159
+erdos_prop: 0
+prob0: 0
+prob1: 0.5
 SUMMARY TABLE
-         method    n  rmse   mae ci_oracle ci_est se_est bias_oracle se_oracle
-          leung 2000 0.231 0.186     0.950  0.970  0.260       0.007     0.231
-             md 2000 0.370 0.318     0.706  0.790  0.243      -0.302     0.214
- marginal_Radon 2000 0.197 0.158     0.952  0.988  0.249       0.006     0.197
-     base_Radon 2000 0.403 0.347     0.711  0.885  0.310      -0.330     0.231
-
-============================================================
-CONFIG ROW: 4
-
-CONFIG PARAMETERS
-  n                 : 500
-
-  n_sims            : 2000
-
-  prob1             : 0.5
-
-  prob0             : 0
-
-  distC             : hypergeom
-
-  probC             : 0.7
-
-  seed              : 123
-
-  output            : hypergeom
-
-  erdos_prop        : 0.5
-
-  cluster_regime    : 0.66666667
-
-  cluster_num       : 63
-
-  d_tabulate        : 0:8, 1:39, 2:77, 3:95, 4:101, 5:62, 6:58, 7:30, 8:15, 9:6, 10:7, 11:2
-
-  neighbor_clusters_tabulate: 0:100, 1:156, 2:149, 3:65, 4:21, 5:7, 6:1, 7:1
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.2312582 0.1856193 0.9500 0.9700 0.2610668  0.007422237 0.2311969
+md 2000 0.3703467 0.3184133 0.7055 0.7710 0.2432151 -0.301960349 0.2144753
+marginal_Radon 2000 0.1970784 0.1584693 0.9520 0.9825 0.2489332  0.005879215 0.1970400
+============================
+n: 500
+cluster_num: 63
+erdos_prop: 0.5
+prob0: 0
+prob1: 0.5
 SUMMARY TABLE
-         method    n  rmse   mae ci_oracle ci_est se_est bias_oracle se_oracle
-          leung 2000 0.742 0.591     0.948  0.941  0.711       0.009     0.742
-             md 2000 1.922 1.863     0.026  0.028  0.488      -1.863     0.473
- marginal_Radon 2000 0.541 0.430     0.947  0.979  0.645      -0.010     0.541
-     base_Radon 2000 1.067 0.940     0.597  0.861  0.775      -0.922     0.536
-
-============================================================
-CONFIG ROW: 5
-
-CONFIG PARAMETERS
-  n                 : 1000
-
-  n_sims            : 2000
-
-  prob1             : 0.5
-
-  prob0             : 0
-
-  distC             : hypergeom
-
-  probC             : 0.7
-
-  seed              : 123
-
-  output            : hypergeom
-
-  erdos_prop        : 0.5
-
-  cluster_regime    : 0.66666667
-
-  cluster_num       : 100
-
-  d_tabulate        : 0:12, 1:57, 2:125, 3:187, 4:213, 5:150, 6:123, 7:64, 8:37, 9:18, 10:8, 11:4, 12:2
-
-  neighbor_clusters_tabulate: 0:189, 1:307, 2:264, 3:153, 4:55, 5:23, 6:7, 7:2
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.7423175 0.5909953 0.9475 0.9330 0.7264752  0.008857156 0.7424503
+md 2000 1.9223863 1.8632275 0.0265 0.0405 0.4875980 -1.863227534 0.4733543
+marginal_Radon 2000 0.5411903 0.4301707 0.9465 0.9635 0.6489763 -0.010105427 0.5412313
+============================
+n: 1000
+cluster_num: 100
+erdos_prop: 0.5
+prob0: 0
+prob1: 0.5
 SUMMARY TABLE
-         method    n  rmse   mae ci_oracle ci_est se_est bias_oracle se_oracle
-          leung 2000 0.559 0.445     0.949  0.947  0.546      -0.006     0.559
-             md 2000 1.898 1.867     0.000  0.000  0.343      -1.867     0.341
- marginal_Radon 2000 0.398 0.321     0.954  0.987  0.492      -0.018     0.398
-     base_Radon 2000 0.977 0.891     0.428  0.817  0.634      -0.886     0.411
-
-============================================================
-CONFIG ROW: 6
-
-CONFIG PARAMETERS
-  n                 : 2000
-
-  n_sims            : 2000
-
-  prob1             : 0.5
-
-  prob0             : 0
-
-  distC             : hypergeom
-
-  probC             : 0.7
-
-  seed              : 123
-
-  output            : hypergeom
-
-  erdos_prop        : 0.5
-
-  cluster_regime    : 0.66666667
-
-  cluster_num       : 159
-
-  d_tabulate        : 0:37, 1:114, 2:246, 3:340, 4:388, 5:309, 6:266, 7:156, 8:81, 9:32, 10:18, 11:10, 12:2, 13:1
-
-  neighbor_clusters_tabulate: 0:374, 1:628, 2:533, 3:296, 4:123, 5:33, 6:8, 7:2, 8:3
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.5587606 0.4445338 0.9485 0.943 0.5602106 -0.006077452 0.5588673
+md 2000 1.8981813 1.8673685 0.0000 0.000 0.3432824 -1.867368536 0.3407126
+marginal_Radon 2000 0.3978566 0.3206311 0.9540 0.976 0.4944308 -0.017600212 0.3975665
+============================
+n: 2000
+cluster_num: 159
+erdos_prop: 0.5
+prob0: 0
+prob1: 0.5
 SUMMARY TABLE
-         method    n  rmse   mae ci_oracle ci_est se_est bias_oracle se_oracle
-          leung 2000 0.402 0.319     0.951  0.958  0.423       0.001     0.402
-             md 2000 1.890 1.874     0.000  0.000  0.255      -1.874     0.246
- marginal_Radon 2000 0.285 0.227     0.950  0.992  0.386       0.000     0.286
-     base_Radon 2000 0.938 0.892     0.129  0.594  0.491      -0.892     0.290
-
-============================================================
-CONFIG ROW: 7
-
-CONFIG PARAMETERS
-  n                 : 500
-
-  n_sims            : 2000
-
-  prob1             : 0.5
-
-  prob0             : 0
-
-  distC             : hypergeom
-
-  probC             : 0.7
-
-  seed              : 123
-
-  output            : hypergeom
-
-  erdos_prop        : 1
-
-  cluster_regime    : 0.66666667
-
-  cluster_num       : 63
-
-  d_tabulate        : 0:2, 1:15, 2:35, 3:53, 4:73, 5:85, 6:75, 7:72, 8:39, 9:28, 10:10, 11:6, 12:2, 13:2, 14:2, 15:1
-
-  neighbor_clusters_tabulate: 0:29, 1:70, 2:112, 3:115, 4:87, 5:50, 6:25, 7:7, 8:3, 9:1, 10:1
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.4020055 0.3191405 0.9505 0.9600 0.4327914  1.278935e-03 0.4021040
+md 2000 1.8899728 1.8739167 0.0000 0.0000 0.2546641 -1.873917e+00 0.2458935
+marginal_Radon 2000 0.2854810 0.2267292 0.9495 0.9885 0.3868338 -5.494336e-05 0.2855524
+============================
+n: 500
+cluster_num: 63
+erdos_prop: 1
+prob0: 0
+prob1: 0.5
 SUMMARY TABLE
-         method    n  rmse   mae ci_oracle ci_est se_est bias_oracle se_oracle
-          leung 2000 1.148 0.902     0.946  0.880  0.923       0.019     1.148
-             md 2000 3.547 3.506     0.000  0.000  0.526      -3.506     0.535
- marginal_Radon 2000 0.720 0.574     0.956  0.975  0.812      -0.029     0.720
-     base_Radon 2000 1.676 1.545     0.354  0.756  1.023      -1.540     0.663
-
-============================================================
-CONFIG ROW: 8
-
-CONFIG PARAMETERS
-  n                 : 1000
-
-  n_sims            : 2000
-
-  prob1             : 0.5
-
-  prob0             : 0
-
-  distC             : hypergeom
-
-  probC             : 0.7
-
-  seed              : 123
-
-  output            : hypergeom
-
-  erdos_prop        : 1
-
-  cluster_regime    : 0.66666667
-
-  cluster_num       : 100
-
-  d_tabulate        : 0:2, 1:20, 2:44, 3:116, 4:162, 5:165, 6:171, 7:132, 8:77, 9:50, 10:31, 11:14, 12:9, 13:7
-
-  neighbor_clusters_tabulate: 0:46, 1:156, 2:208, 3:231, 4:181, 5:108, 6:38, 7:20, 8:12
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 1.1481338 0.9024188 0.9455 0.870 0.9358790  0.01886539 1.1482659
+md 2000 3.5468203 3.5061918 0.0000 0.000 0.5258879 -3.50619177 0.5354411
+marginal_Radon 2000 0.7204575 0.5737735 0.9555 0.962 0.8240793 -0.02936545 0.7200388
+============================
+n: 1000
+cluster_num: 100
+erdos_prop: 1
+prob0: 0
+prob1: 0.5
 SUMMARY TABLE
-         method    n  rmse   mae ci_oracle ci_est se_est bias_oracle se_oracle
-          leung 2000 0.825 0.651     0.944  0.914  0.720      -0.025     0.825
-             md 2000 3.370 3.348     0.000  0.000  0.366      -3.348     0.380
- marginal_Radon 2000 0.511 0.409     0.948  0.986  0.624      -0.033     0.510
-     base_Radon 2000 1.485 1.399     0.203  0.662  0.814      -1.398     0.501
-
-============================================================
-CONFIG ROW: 9
-
-CONFIG PARAMETERS
-  n                 : 2000
-
-  n_sims            : 2000
-
-  prob1             : 0.5
-
-  prob0             : 0
-
-  distC             : hypergeom
-
-  probC             : 0.7
-
-  seed              : 123
-
-  output            : hypergeom
-
-  erdos_prop        : 1
-
-  cluster_regime    : 0.66666667
-
-  cluster_num       : 159
-
-  d_tabulate        : 0:6, 1:47, 2:98, 3:182, 4:292, 5:333, 6:291, 7:280, 8:211, 9:112, 10:80, 11:33, 12:19, 13:7, 14:7, 15:2
-
-  neighbor_clusters_tabulate: 0:98, 1:271, 2:417, 3:456, 4:353, 5:208, 6:118, 7:52, 8:20, 9:3, 10:3, 11:1
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.8246862 0.6513789 0.944 0.8885 0.7358075 -0.02460709 0.8245252
+md 2000 3.3696197 3.3481158 0.000 0.0000 0.3663470 -3.34811583 0.3801706
+marginal_Radon 2000 0.5106509 0.4090218 0.948 0.9680 0.6303552 -0.03261410 0.5097358
+============================
+n: 2000
+cluster_num: 159
+erdos_prop: 1
+prob0: 0
+prob1: 0.5
 SUMMARY TABLE
-         method    n  rmse   mae ci_oracle ci_est se_est bias_oracle se_oracle
-          leung 2000 0.638 0.500     0.947  0.932  0.604      -0.005     0.638
-             md 2000 3.488 3.478     0.000  0.000  0.269      -3.478     0.269
- marginal_Radon 2000 0.371 0.296     0.953  0.997  0.537       0.002     0.371
-     base_Radon 2000 1.515 1.470     0.018  0.341  0.679      -1.470     0.366
-
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.6382590 0.4996906 0.9465 0.931 0.6214761 -0.005019940 0.6383989
+md 2000 3.4882093 3.4778515 0.0000 0.000 0.2687225 -3.477851534 0.2686795
+marginal_Radon 2000 0.3709953 0.2958095 0.9525 0.992 0.5402906  0.001698243 0.3710842

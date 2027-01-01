@@ -1,0 +1,13 @@
+Wald per replication | block HAC v1
+============================
+n: 500
+cluster_num: 63
+erdos_prop: 1
+prob0: 0.2
+prob1: 0.5
+SUMMARY TABLE
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 2.0386538 1.5723961 0.9525 0.7415 1.3566500  0.35205566 2.0085276
+md 2000 2.3426650 2.2416313 0.0890 0.0855 0.6744510 -2.24163134 0.6807348
+marginal_Radon 2000 0.5928690 0.4789551 0.9525 0.9210 0.5855213 -0.07792392 0.5878727
+base_Radon 2000 0.8802965 0.6584295 0.9575 0.9225 0.9636894 -0.16380475 0.8651383

@@ -34,7 +34,7 @@ done
     --hac "$HYPER_HAC" \
     --bc  "$HYPER_BC" \
     --label tab:sim_hypergeom \
-    --caption "Simulation results under \textbf{complete cluster randomization} (\$n=\mathrm{round}(N^{2/3})\$, exactly \$\mathrm{round}(0.7n)\$ treated clusters). \$\phi_1=\mathrm{Bernoulli}(0.5)\$ vs.\ \$\phi_0\equiv 0\$. Overall effect \$\mathrm{CE}^O(\phi_1,\phi_0)\$. For the Marginal Radon--Nikodym estimator, rows labeled HAC and BC correspond to the uncorrected estimator \$\hat{\mathbf{\Sigma}}_{1,\mathrm{marg}}\$ and the bias-corrected estimator \$\hat{\mathbf{\Sigma}}_{2,\mathrm{marg}}\$, respectively."
+    --caption "Simulation results under \textbf{complete cluster randomization} (\$n=\mathrm{round}(N^{2/3})\$, exactly \$\lfloor 0.7n\rfloor\$ treated clusters). \$\phi_1=\mathrm{Bernoulli}(0.5)\$ vs.\ \$\phi_0\equiv 0\$. Overall effect \$\mathrm{CE}^O(\phi_1,\phi_0)\$. For the Marginal Radon--Nikodym estimator, rows labeled HAC and BC correspond to the uncorrected estimator \$\hat{\mathbf{\Sigma}}_{1,\mathrm{marg}}\$ and the bias-corrected estimator \$\hat{\mathbf{\Sigma}}_{2,\mathrm{marg}}\$, respectively."
   if [ -f "$RESULTS/crn_binom_accuracy_summaries.txt" ]; then
     Rscript summaries_to_latex.R \
       --hac "$RESULTS/crn_binom_accuracy_summaries.txt" \

@@ -1,0 +1,100 @@
+Wald per replication | block HAC v1
+============================
+n: 500
+cluster_num: 63
+erdos_prop: 0
+prob0: 0
+prob1: 0.5
+SUMMARY TABLE
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.5118609 0.4136472 0.9545 0.9600 0.5604217  0.001772666 0.5119859
+md 2000 0.6119559 0.5047821 0.8580 0.8500 0.4817135 -0.410731679 0.4537537
+marginal_Radon 2000 0.4562008 0.3667890 0.9575 0.9615 0.5221245 -0.008805664 0.4562298
+============================
+n: 1000
+cluster_num: 100
+erdos_prop: 0
+prob0: 0
+prob1: 0.5
+SUMMARY TABLE
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.3280228 0.2592309 0.9465 0.9560 0.3560634  0.014226114 0.3277962
+md 2000 0.4299876 0.3570907 0.8360 0.8495 0.3294047 -0.301382555 0.3067653
+marginal_Radon 2000 0.3058657 0.2424991 0.9450 0.9565 0.3337187  0.001188807 0.3059399
+============================
+n: 2000
+cluster_num: 159
+erdos_prop: 0
+prob0: 0
+prob1: 0.5
+SUMMARY TABLE
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.2348739 0.1859079 0.9480 0.9700 0.2611328 -0.001964706 0.2349244
+md 2000 0.3804162 0.3273604 0.7145 0.7595 0.2432455 -0.311115141 0.2189700
+marginal_Radon 2000 0.2279873 0.1831037 0.9505 0.9630 0.2489035 -0.005532477 0.2279771
+============================
+n: 500
+cluster_num: 63
+erdos_prop: 0.5
+prob0: 0
+prob1: 0.5
+SUMMARY TABLE
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.7362047 0.5878541 0.9555 0.9280 0.7241819 -0.04856179 0.7347850
+md 2000 1.9235418 1.8619792 0.0330 0.0525 0.4859198 -1.86197925 0.4828695
+marginal_Radon 2000 0.6131893 0.4888137 0.9570 0.9415 0.6398710 -0.03183541 0.6125154
+============================
+n: 1000
+cluster_num: 100
+erdos_prop: 0.5
+prob0: 0
+prob1: 0.5
+SUMMARY TABLE
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.5471930 0.4333699 0.9500 0.9345 0.5590541 -0.02993649 0.5465102
+md 2000 1.8881808 1.8564750 0.0005 0.0010 0.3442864 -1.85647500 0.3446547
+marginal_Radon 2000 0.4647241 0.3702866 0.9535 0.9495 0.4934446 -0.02624902 0.4640983
+============================
+n: 2000
+cluster_num: 159
+erdos_prop: 0.5
+prob0: 0
+prob1: 0.5
+SUMMARY TABLE
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.4116452 0.3291699 0.951 0.9515 0.4339618 -0.01656881 0.4114145
+md 2000 1.8945897 1.8785256 0.000 0.0000 0.2548227 -1.87852555 0.2462561
+marginal_Radon 2000 0.3523922 0.2831723 0.952 0.9625 0.3857528 -0.01294485 0.3522424
+============================
+n: 500
+cluster_num: 63
+erdos_prop: 1
+prob0: 0
+prob1: 0.5
+SUMMARY TABLE
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 1.1149343 0.8729221 0.9415 0.853 0.9442543 -0.11961119 1.1087770
+md 2000 3.5513874 3.5106771 0.0000 0.000 0.5250942 -3.51067706 0.5363233
+marginal_Radon 2000 0.8482035 0.6760951 0.9500 0.911 0.8155623 -0.06979851 0.8455382
+============================
+n: 1000
+cluster_num: 100
+erdos_prop: 1
+prob0: 0
+prob1: 0.5
+SUMMARY TABLE
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.8359005 0.6620769 0.958 0.889 0.7424444 -0.07231593 0.8329748
+md 2000 3.3557091 3.3334026 0.000 0.000 0.3667811 -3.33340259 0.3863745
+marginal_Radon 2000 0.6252803 0.5003340 0.944 0.933 0.6264023 -0.05217647 0.6232554
+============================
+n: 2000
+cluster_num: 159
+erdos_prop: 1
+prob0: 0
+prob1: 0.5
+SUMMARY TABLE
+method n rmse mae ci_oracle ci_est se_est bias_oracle se_oracle
+leung 2000 0.6779294 0.5376152 0.9530 0.9110 0.6359518 -0.07499711 0.6739368
+md 2000 3.4977449 3.4871493 0.0000 0.0000 0.2690676 -3.48714928 0.2721139
+marginal_Radon 2000 0.4877925 0.3919592 0.9535 0.9555 0.5352567 -0.03403823 0.4867251

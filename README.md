@@ -27,16 +27,15 @@ remotes::install_github("yihuihe4Wharton/generalClusterExp")
 
 All simulation scripts are self-contained under `simulation/`.
 
-- **Rebuild the LaTeX tables from the pre-computed 2,000-replication summaries** (instant):
+- **Rebuild the LaTeX tables from the pre-computed 2,000-replication summaries in `simulation/results/wald/`** (instant):
   ```bash
   cd simulation
   bash build_sim_tables.sh
   ```
-- **Re-run the full Monte Carlo study** (2,000 replications across $N \in \{500, 1000, 2000\}$ and $\rho \in \{0, 0.5, 1\}$ under both independent Bernoulli and complete cluster randomization; see `simulation/README.md` for details and HPC submission):
+- **Re-run the full Monte Carlo study locally** (2,000 replications across $N \in \{500, 1000, 2000\}$ and $\rho \in \{0, 0.5, 1\}$ under both independent Bernoulli and complete cluster randomization, plus the CRN comparison; see `simulation/README.md` for HPC submission):
   ```bash
   cd simulation
-  Rscript test_server.R --config_file=config_main_binom.txt --ncores=8
-  Rscript test_server.R --config_file=config_main_hypergeom.txt --ncores=8
+  Rscript run_local.R
   ```
 
 ## 2. Kenya cash-transfer case study (Section 6 and Supplementary Material)
