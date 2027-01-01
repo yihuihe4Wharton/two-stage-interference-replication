@@ -1,0 +1,37 @@
+     sample.   r_n   effect median_ratio
+      <char> <int>   <char>        <num>
+ 1: eligible     1   Direct    0.5805789
+ 2: eligible     1 Indirect    0.4345046
+ 3: eligible     1  Overall    0.4626100
+ 4: eligible     1    Total    0.6417913
+ 5: eligible     2   Direct    0.6619913
+ 6: eligible     2 Indirect    0.6209256
+ 7: eligible     2  Overall    0.5443844
+ 8: eligible     2    Total    0.5660582
+ 9:  nonelig     1   Direct    0.5803107
+10:  nonelig     1 Indirect    0.4382034
+11:  nonelig     1  Overall    0.4720205
+12:  nonelig     1    Total    0.6135579
+13:  nonelig     2   Direct    0.8805709
+14:  nonelig     2 Indirect    0.7140079
+15:  nonelig     2  Overall    0.6743076
+16:  nonelig     2    Total    0.5882500
+
+     sample   r_n n_alltreat n_nonetreat pct_excluded  deg_mean phi_mean
+     <char> <int>      <int>       <int>        <num>     <num>    <num>
+1: eligible     1        170         184     45.78867  7.027565 2.252680
+2: eligible     2         66          87     76.56968 16.087289 3.771822
+3:  nonelig     1        170         184     45.78867  7.027565 2.252680
+4:  nonelig     2         66          87     76.56968 16.087289 3.771822
+
+Consumption, eligible sample:
+     r_n   effect estimate_iptw   se_iptw estimate_mrn   se_mrn     ratio
+   <int>   <char>         <num>     <num>        <num>    <num>     <num>
+1:     1   Direct     357.57032 107.97386    293.35275 75.57554 0.6999429
+2:     1 Indirect      50.39361 125.27209     43.72503 54.59177 0.4357856
+3:     1  Overall     107.50229  96.07262    102.63816 44.03447 0.4583457
+4:     1    Total     407.96393 117.29466    337.07778 77.31348 0.6591389
+5:     2   Direct     654.09876 126.03605    338.75184 83.43476 0.6619913
+6:     2 Indirect     -34.83099 137.06245     27.10883 92.81532 0.6771754
+7:     2  Overall     226.83015 115.04539     98.85324 60.58217 0.5265936
+8:     2    Total     619.26777 145.00015    365.86067 84.89266 0.5854660

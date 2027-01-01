@@ -1,0 +1,3 @@
+md5=bbae71909af86d71cb57ad3b7e445803
+source=Leung (2025), Table 3 and Supplement Tables SA.4.1--SA.4.3
+radii_km=1.6,2

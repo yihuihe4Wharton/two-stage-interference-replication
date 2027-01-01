@@ -1,0 +1,625 @@
+sample,r_n,outcome,outcome_label,method,effect,estimate,se,well_defined,variance_type,n_used
+eligible,1,p2_consumption_wins_PPP,consumption,iptw,Direct,357.570318728092,107.973859555868,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p2_consumption_wins_PPP,consumption,iptw,Indirect,50.3936136118496,125.272089792894,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p2_consumption_wins_PPP,consumption,iptw,Total,407.963932339942,117.294664612873,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p2_consumption_wins_PPP,consumption,iptw,Overall,107.502289777129,96.0726217582317,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p2_consumption_wins_PPP,consumption,mrn,Direct,293.352754839713,75.5755389621536,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p2_consumption_wins_PPP,consumption,mrn,Indirect,43.7250288719711,54.5917676422182,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p2_consumption_wins_PPP,consumption,mrn,Total,337.077783711684,77.3134782748096,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p2_consumption_wins_PPP,consumption,mrn,Overall,102.638164657038,44.0344717786158,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p2_consumption_wins_PPP,consumption,leung_py,Direct,357.570318728096,102.08644467826,TRUE,Leung (2025) max sandwich,
+eligible,1,p2_consumption_wins_PPP,consumption,leung_py,Indirect,50.3936136118505,181.804066810382,TRUE,Leung (2025) max sandwich,
+eligible,1,p2_consumption_wins_PPP,consumption,leung_py,Total,407.963932339946,167.337301326181,TRUE,Leung (2025) max sandwich,
+eligible,1,p2_consumption_wins_PPP,consumption,leung_py,Overall,107.502289777127,91.2268633287014,TRUE,Leung (2025) max sandwich,
+eligible,1,nondurables_exp_wins_PPP,non-durable,iptw,Direct,218.998228716628,93.26244647987,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,nondurables_exp_wins_PPP,non-durable,iptw,Indirect,80.305405268522,119.482604368858,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,nondurables_exp_wins_PPP,non-durable,iptw,Total,299.30363398515,108.451533183238,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,nondurables_exp_wins_PPP,non-durable,iptw,Overall,117.279383029626,82.1150033845018,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,nondurables_exp_wins_PPP,non-durable,mrn,Direct,193.151144188335,66.0843945538073,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,nondurables_exp_wins_PPP,non-durable,mrn,Indirect,43.7216407341061,50.8068037014254,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,nondurables_exp_wins_PPP,non-durable,mrn,Total,236.872784922441,71.0274246294001,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,nondurables_exp_wins_PPP,non-durable,mrn,Overall,88.4986933646783,40.7624380702195,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,nondurables_exp_wins_PPP,non-durable,leung_py,Direct,218.998228716631,88.7368007615113,TRUE,Leung (2025) max sandwich,
+eligible,1,nondurables_exp_wins_PPP,non-durable,leung_py,Indirect,80.3054052685238,185.436723313216,TRUE,Leung (2025) max sandwich,
+eligible,1,nondurables_exp_wins_PPP,non-durable,leung_py,Total,299.303633985155,171.438540102808,TRUE,Leung (2025) max sandwich,
+eligible,1,nondurables_exp_wins_PPP,non-durable,leung_py,Overall,117.279383029626,75.9055986649895,TRUE,Leung (2025) max sandwich,
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,iptw,Direct,95.2099052036053,60.11583550189,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,iptw,Indirect,69.2017896288076,66.5609975630504,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,iptw,Total,164.411694832413,62.1789061722568,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,iptw,Overall,80.6687791180129,43.6518366771136,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,mrn,Direct,89.6089379668438,43.5727239713326,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,mrn,Indirect,27.8237989407978,30.871724879044,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,mrn,Total,117.432736907642,42.0033416635484,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,mrn,Overall,44.7198437261309,23.1412778479449,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Direct,95.2099052036067,59.6532856090436,TRUE,Leung (2025) max sandwich,
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Indirect,69.201789628808,103.668661636204,TRUE,Leung (2025) max sandwich,
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Total,164.411694832415,95.3153231806203,TRUE,Leung (2025) max sandwich,
+eligible,1,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Overall,80.6687791180143,42.3904064720779,TRUE,Leung (2025) max sandwich,
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Direct,-4.26235177590406,16.2076185141746,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Indirect,12.5121585438861,14.1920132681326,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Total,8.24980676798207,9.89027689562962,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Overall,-4.158885193792,12.6049854866805,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Direct,7.33061471494529,8.18245881329136,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Indirect,-2.94248335156068,4.65672968000966,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Total,4.38813136338462,7.13018854084416,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Overall,-1.83533370254419,4.34421147091528,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Direct,-4.26235177590407,15.067428257896,TRUE,Leung (2025) max sandwich,
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Indirect,12.5121585438862,18.3225326552171,TRUE,Leung (2025) max sandwich,
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Total,8.24980676798212,14.5618773435276,TRUE,Leung (2025) max sandwich,
+eligible,1,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Overall,-4.158885193792,12.3235075409025,TRUE,Leung (2025) max sandwich,
+eligible,1,durables_exp_wins_PPP,durable,iptw,Direct,123.372669289082,26.179803025453,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,durables_exp_wins_PPP,durable,iptw,Indirect,-21.9317114880219,21.484239005931,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,durables_exp_wins_PPP,durable,iptw,Total,101.44095780106,26.4252617342037,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,durables_exp_wins_PPP,durable,iptw,Overall,3.56831759160801,28.238963807003,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,durables_exp_wins_PPP,durable,mrn,Direct,89.8149390398124,20.6475679896224,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,durables_exp_wins_PPP,durable,mrn,Indirect,2.94633511514188,11.4443834606428,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,durables_exp_wins_PPP,durable,mrn,Total,92.7612741549543,17.9561343623499,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,durables_exp_wins_PPP,durable,mrn,Overall,18.6906554432975,11.051193414359,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,durables_exp_wins_PPP,durable,leung_py,Direct,123.372669289082,24.8625934448791,TRUE,Leung (2025) max sandwich,
+eligible,1,durables_exp_wins_PPP,durable,leung_py,Indirect,-21.9317114880219,31.395376672839,TRUE,Leung (2025) max sandwich,
+eligible,1,durables_exp_wins_PPP,durable,leung_py,Total,101.44095780106,35.3218369239784,TRUE,Leung (2025) max sandwich,
+eligible,1,durables_exp_wins_PPP,durable,leung_py,Overall,3.56831759160798,27.2605768663516,TRUE,Leung (2025) max sandwich,
+eligible,1,p1_assets_wins_PPP,assets,iptw,Direct,257.341400897466,62.776485697146,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p1_assets_wins_PPP,assets,iptw,Indirect,-44.2747344986635,78.9637897647735,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p1_assets_wins_PPP,assets,iptw,Total,213.066666398803,62.1711044905013,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p1_assets_wins_PPP,assets,iptw,Overall,40.494652175906,59.3669336439893,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p1_assets_wins_PPP,assets,mrn,Direct,196.856240588221,36.4467008901531,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p1_assets_wins_PPP,assets,mrn,Indirect,-8.48451071423472,34.1950805157691,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p1_assets_wins_PPP,assets,mrn,Total,188.371729873986,39.9008715256058,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p1_assets_wins_PPP,assets,mrn,Overall,52.8669424941855,26.100439678358,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p1_assets_wins_PPP,assets,leung_py,Direct,257.341400897467,61.5888490129422,TRUE,Leung (2025) max sandwich,
+eligible,1,p1_assets_wins_PPP,assets,leung_py,Indirect,-44.2747344986628,119.01140690763,TRUE,Leung (2025) max sandwich,
+eligible,1,p1_assets_wins_PPP,assets,leung_py,Total,213.066666398804,107.713678160671,TRUE,Leung (2025) max sandwich,
+eligible,1,p1_assets_wins_PPP,assets,leung_py,Overall,40.4946521759058,57.539944878683,TRUE,Leung (2025) max sandwich,
+eligible,1,h1_10_housevalue_wins_PPP,housing,iptw,Direct,454.755432652384,53.057451560436,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h1_10_housevalue_wins_PPP,housing,iptw,Indirect,-18.5485503809431,62.1111847399169,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h1_10_housevalue_wins_PPP,housing,iptw,Total,436.206882271441,55.9277474222639,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h1_10_housevalue_wins_PPP,housing,iptw,Overall,152.562187281742,59.1179166843522,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h1_10_housevalue_wins_PPP,housing,mrn,Direct,370.575517841959,27.7354406242845,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h1_10_housevalue_wins_PPP,housing,mrn,Indirect,37.9321281094125,30.2155974310829,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h1_10_housevalue_wins_PPP,housing,mrn,Total,408.507645951372,32.8677713858194,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h1_10_housevalue_wins_PPP,housing,mrn,Overall,150.577918047642,28.2517716289986,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h1_10_housevalue_wins_PPP,housing,leung_py,Direct,454.755432652386,52.1178717027548,TRUE,Leung (2025) max sandwich,
+eligible,1,h1_10_housevalue_wins_PPP,housing,leung_py,Indirect,-18.5485503809429,91.6126176901368,TRUE,Leung (2025) max sandwich,
+eligible,1,h1_10_housevalue_wins_PPP,housing,leung_py,Total,436.206882271443,87.6397514244937,TRUE,Leung (2025) max sandwich,
+eligible,1,h1_10_housevalue_wins_PPP,housing,leung_py,Overall,152.562187281742,56.9092677416774,TRUE,Leung (2025) max sandwich,
+eligible,1,h1_11_landvalue_wins_PPP,land,iptw,Direct,-312.949436565993,588.796393604327,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h1_11_landvalue_wins_PPP,land,iptw,Indirect,560.965925783079,561.811835877659,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h1_11_landvalue_wins_PPP,land,iptw,Total,248.016489217086,374.482621458527,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h1_11_landvalue_wins_PPP,land,iptw,Overall,346.39518875259,361.539986013864,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,h1_11_landvalue_wins_PPP,land,mrn,Direct,292.526773557015,262.604373489154,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h1_11_landvalue_wins_PPP,land,mrn,Indirect,-126.676737214052,219.680893645756,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h1_11_landvalue_wins_PPP,land,mrn,Total,165.850036342963,198.78413807318,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h1_11_landvalue_wins_PPP,land,mrn,Overall,61.8467995886272,139.04089652655,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,h1_11_landvalue_wins_PPP,land,leung_py,Direct,-312.949436565991,587.163209550448,TRUE,Leung (2025) max sandwich,
+eligible,1,h1_11_landvalue_wins_PPP,land,leung_py,Indirect,560.965925783082,727.085529638776,TRUE,Leung (2025) max sandwich,
+eligible,1,h1_11_landvalue_wins_PPP,land,leung_py,Total,248.016489217091,583.174396306684,TRUE,Leung (2025) max sandwich,
+eligible,1,h1_11_landvalue_wins_PPP,land,leung_py,Overall,346.395188752594,324.861189458701,TRUE,Leung (2025) max sandwich,
+eligible,1,p3_totincome_wins_PPP,income,iptw,Direct,123.528604040805,131.064102576214,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p3_totincome_wins_PPP,income,iptw,Indirect,61.4676589915088,124.363917213729,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p3_totincome_wins_PPP,income,iptw,Total,184.996263032314,98.0918018924086,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p3_totincome_wins_PPP,income,iptw,Overall,84.319020603198,82.3908340523603,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p3_totincome_wins_PPP,income,mrn,Direct,59.5158268971018,61.499542777583,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p3_totincome_wins_PPP,income,mrn,Indirect,62.4426153543245,41.5069264319967,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p3_totincome_wins_PPP,income,mrn,Total,121.958442251426,60.9629422226452,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p3_totincome_wins_PPP,income,mrn,Overall,61.5411956961773,38.1148219811108,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p3_totincome_wins_PPP,income,leung_py,Direct,123.528604040806,125.698554151605,TRUE,Leung (2025) max sandwich,
+eligible,1,p3_totincome_wins_PPP,income,leung_py,Indirect,61.4676589915098,164.388607466221,TRUE,Leung (2025) max sandwich,
+eligible,1,p3_totincome_wins_PPP,income,leung_py,Total,184.996263032316,158.971837621894,TRUE,Leung (2025) max sandwich,
+eligible,1,p3_totincome_wins_PPP,income,leung_py,Overall,84.3190206031984,80.5145906692874,TRUE,Leung (2025) max sandwich,
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,iptw,Direct,4.55917645185758,15.6787520688577,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,iptw,Indirect,-4.29587854390383,14.3838007107736,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,iptw,Total,0.263297907953756,11.6432539714536,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,iptw,Overall,4.05193018850278,10.5279389499808,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,mrn,Direct,-2.07735598807797,6.37069225953889,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,mrn,Indirect,2.15966865356553,6.94063118699411,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,mrn,Total,0.0823126654875637,7.70883319653906,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,mrn,Overall,0.311633667287154,6.24429879789521,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Direct,4.55917645185768,15.6102331007217,TRUE,Leung (2025) max sandwich,
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Indirect,-4.29587854390378,19.5946009942035,TRUE,Leung (2025) max sandwich,
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Total,0.263297907953898,18.4814335411138,TRUE,Leung (2025) max sandwich,
+eligible,1,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Overall,4.05193018850287,10.4248284783837,TRUE,Leung (2025) max sandwich,
+eligible,1,tottaxpaid_all_wins_PPP,tax,iptw,Direct,0.0530078524303157,2.07593541095415,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,tottaxpaid_all_wins_PPP,tax,iptw,Indirect,0.124665687800828,2.62896759042803,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,tottaxpaid_all_wins_PPP,tax,iptw,Total,0.177673540231144,2.33441713088401,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,tottaxpaid_all_wins_PPP,tax,iptw,Overall,-0.810814798269849,1.97723692685049,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,tottaxpaid_all_wins_PPP,tax,mrn,Direct,2.12541776624738,1.55830976322448,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,tottaxpaid_all_wins_PPP,tax,mrn,Indirect,-0.40434490821346,1.18431870028021,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,tottaxpaid_all_wins_PPP,tax,mrn,Total,1.72107285803392,1.47562106377887,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,tottaxpaid_all_wins_PPP,tax,mrn,Overall,-0.328682185174017,0.992194851622798,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,tottaxpaid_all_wins_PPP,tax,leung_py,Direct,0.0530078524303299,2.05731642667765,TRUE,Leung (2025) max sandwich,
+eligible,1,tottaxpaid_all_wins_PPP,tax,leung_py,Indirect,0.124665687800842,3.87824205255761,TRUE,Leung (2025) max sandwich,
+eligible,1,tottaxpaid_all_wins_PPP,tax,leung_py,Total,0.177673540231172,3.68077731306036,TRUE,Leung (2025) max sandwich,
+eligible,1,tottaxpaid_all_wins_PPP,tax,leung_py,Overall,-0.810814798269842,1.96977471315408,TRUE,Leung (2025) max sandwich,
+eligible,1,totprofit_wins_PPP,profits,iptw,Direct,38.299051629773,61.4177909519767,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,totprofit_wins_PPP,profits,iptw,Indirect,21.9819500765825,64.083534247191,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,totprofit_wins_PPP,profits,iptw,Total,60.2810017063555,48.0161612669028,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,totprofit_wins_PPP,profits,iptw,Overall,20.541938913753,43.0374271229994,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,totprofit_wins_PPP,profits,mrn,Direct,33.1506060567919,37.3245051242187,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,totprofit_wins_PPP,profits,mrn,Indirect,9.54734355254271,26.8244969479917,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,totprofit_wins_PPP,profits,mrn,Total,42.6979496093346,27.5459124853869,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,totprofit_wins_PPP,profits,mrn,Overall,11.196311461278,16.8102573956269,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,totprofit_wins_PPP,profits,leung_py,Direct,38.2990516297731,49.7415057292337,TRUE,Leung (2025) max sandwich,
+eligible,1,totprofit_wins_PPP,profits,leung_py,Indirect,21.9819500765829,73.7183617209309,TRUE,Leung (2025) max sandwich,
+eligible,1,totprofit_wins_PPP,profits,leung_py,Total,60.281001706356,71.7053061900512,TRUE,Leung (2025) max sandwich,
+eligible,1,totprofit_wins_PPP,profits,leung_py,Overall,20.541938913753,40.1994477922367,TRUE,Leung (2025) max sandwich,
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,iptw,Direct,77.4894413859227,84.6047375667497,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,iptw,Indirect,33.1546221592847,75.5638827633579,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,iptw,Total,110.644063545207,74.6055592311248,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,iptw,Overall,63.8780094581058,54.3424035334706,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,mrn,Direct,19.5361448828032,45.5196421164151,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,mrn,Indirect,52.9586643512728,32.8328557249243,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,mrn,Total,72.494809234076,43.8198416534543,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,mrn,Overall,46.2956576121654,30.4019574333309,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,leung_py,Direct,77.4894413859229,78.9839828436723,TRUE,Leung (2025) max sandwich,
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,leung_py,Indirect,33.1546221592849,113.243848970101,TRUE,Leung (2025) max sandwich,
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,leung_py,Total,110.644063545208,115.165645308912,TRUE,Leung (2025) max sandwich,
+eligible,1,p3_3_wageearnings_wins_PPP,earnings,leung_py,Overall,63.8780094581059,54.328758084719,TRUE,Leung (2025) max sandwich,
+eligible,2,p2_consumption_wins_PPP,consumption,iptw,Direct,654.098762686269,126.036046909108,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p2_consumption_wins_PPP,consumption,iptw,Indirect,-34.8309883910188,137.062445283738,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p2_consumption_wins_PPP,consumption,iptw,Total,619.26777429525,145.000150424842,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p2_consumption_wins_PPP,consumption,iptw,Overall,226.830152905752,115.04539012206,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p2_consumption_wins_PPP,consumption,mrn,Direct,338.751840462355,83.4347612262502,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p2_consumption_wins_PPP,consumption,mrn,Indirect,27.1088255280624,92.8153220823761,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p2_consumption_wins_PPP,consumption,mrn,Total,365.860665990418,84.8926643985644,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p2_consumption_wins_PPP,consumption,mrn,Overall,98.8532399401311,60.5821654694841,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p2_consumption_wins_PPP,consumption,leung_py,Direct,654.098762686269,122.664229155301,TRUE,Leung (2025) max sandwich,
+eligible,2,p2_consumption_wins_PPP,consumption,leung_py,Indirect,-34.8309883910179,231.781211280443,TRUE,Leung (2025) max sandwich,
+eligible,2,p2_consumption_wins_PPP,consumption,leung_py,Total,619.267774295251,232.402479274242,TRUE,Leung (2025) max sandwich,
+eligible,2,p2_consumption_wins_PPP,consumption,leung_py,Overall,226.830152905749,114.879376328786,TRUE,Leung (2025) max sandwich,
+eligible,2,nondurables_exp_wins_PPP,non-durable,iptw,Direct,472.616453545295,107.490828039041,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,nondurables_exp_wins_PPP,non-durable,iptw,Indirect,-30.6001848487681,128.949601853592,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,nondurables_exp_wins_PPP,non-durable,iptw,Total,442.016268696527,132.738388119339,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,nondurables_exp_wins_PPP,non-durable,iptw,Overall,168.362263156796,103.680185892526,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,nondurables_exp_wins_PPP,non-durable,mrn,Direct,229.634836423033,76.4284814659754,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,nondurables_exp_wins_PPP,non-durable,mrn,Indirect,35.0174926794689,93.4759989815694,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,nondurables_exp_wins_PPP,non-durable,mrn,Total,264.652329102502,78.1960913760328,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,nondurables_exp_wins_PPP,non-durable,mrn,Overall,100.465371875122,55.4943573878586,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,nondurables_exp_wins_PPP,non-durable,leung_py,Direct,472.616453545295,106.902591496165,TRUE,Leung (2025) max sandwich,
+eligible,2,nondurables_exp_wins_PPP,non-durable,leung_py,Indirect,-30.6001848487672,219.589162262271,TRUE,Leung (2025) max sandwich,
+eligible,2,nondurables_exp_wins_PPP,non-durable,leung_py,Total,442.016268696528,221.102779704606,TRUE,Leung (2025) max sandwich,
+eligible,2,nondurables_exp_wins_PPP,non-durable,leung_py,Overall,168.362263156795,102.631666969525,TRUE,Leung (2025) max sandwich,
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,iptw,Direct,238.28323682055,62.3920878939915,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,iptw,Indirect,-0.999805262712471,77.6188507800839,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,iptw,Total,237.283431557838,78.2456052356392,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,iptw,Overall,105.537833948798,58.5311004060059,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,mrn,Direct,115.678455952547,53.4880067470294,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,mrn,Indirect,42.3829405421968,67.7703234473318,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,mrn,Total,158.061396494744,48.0459235270102,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,mrn,Overall,77.6951823447416,33.4121549497699,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Direct,238.283236820551,62.3190478099672,TRUE,Leung (2025) max sandwich,
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Indirect,-0.999805262712925,137.710175112577,TRUE,Leung (2025) max sandwich,
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Total,237.283431557838,137.985736709455,TRUE,Leung (2025) max sandwich,
+eligible,2,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Overall,105.537833948798,58.2892847450583,TRUE,Leung (2025) max sandwich,
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Direct,-2.22892727095861,17.7187331150027,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Indirect,-10.0385189580565,15.1411590195749,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Total,-12.2674462290151,15.8365000934994,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Overall,-14.518516683585,13.3243349295125,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Direct,6.51912225663792,12.7176892102876,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Indirect,2.66022885429386,9.28830628915509,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Total,9.17935111093178,7.62843446085178,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Overall,4.76219981840509,6.0150779509678,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Direct,-2.2289272709586,17.0778743665292,TRUE,Leung (2025) max sandwich,
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Indirect,-10.0385189580565,24.4928763315909,TRUE,Leung (2025) max sandwich,
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Total,-12.2674462290151,24.1116497468007,TRUE,Leung (2025) max sandwich,
+eligible,2,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Overall,-14.518516683585,12.7745885774289,TRUE,Leung (2025) max sandwich,
+eligible,2,durables_exp_wins_PPP,durable,iptw,Direct,167.067683145296,33.5608168450044,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,durables_exp_wins_PPP,durable,iptw,Indirect,-4.01496860552164,21.3204427879451,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,durables_exp_wins_PPP,durable,iptw,Total,163.052714539774,32.3381270535901,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,durables_exp_wins_PPP,durable,iptw,Overall,52.0398818927403,29.0581341401502,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,durables_exp_wins_PPP,durable,mrn,Direct,95.6231996863616,23.2095422837451,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,durables_exp_wins_PPP,durable,mrn,Indirect,-3.75738540511478,13.4706876683393,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,durables_exp_wins_PPP,durable,mrn,Total,91.8658142812468,20.5862937994295,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,durables_exp_wins_PPP,durable,mrn,Overall,5.27440572269308,16.7118289706361,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,durables_exp_wins_PPP,durable,leung_py,Direct,167.067683145296,33.523660028627,TRUE,Leung (2025) max sandwich,
+eligible,2,durables_exp_wins_PPP,durable,leung_py,Indirect,-4.01496860552162,34.9472152020398,TRUE,Leung (2025) max sandwich,
+eligible,2,durables_exp_wins_PPP,durable,leung_py,Total,163.052714539774,42.6507696121697,TRUE,Leung (2025) max sandwich,
+eligible,2,durables_exp_wins_PPP,durable,leung_py,Overall,52.0398818927402,28.7404512886272,TRUE,Leung (2025) max sandwich,
+eligible,2,p1_assets_wins_PPP,assets,iptw,Direct,322.715806020729,90.7878682909612,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p1_assets_wins_PPP,assets,iptw,Indirect,-136.20387202107,107.043052136801,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p1_assets_wins_PPP,assets,iptw,Total,186.511933999659,105.813230335947,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p1_assets_wins_PPP,assets,iptw,Overall,14.2901091784854,79.8343255766643,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p1_assets_wins_PPP,assets,mrn,Direct,243.021304010804,47.763409582108,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p1_assets_wins_PPP,assets,mrn,Indirect,-43.8938774878009,53.9802443052029,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p1_assets_wins_PPP,assets,mrn,Total,199.127426523003,49.3670251311484,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p1_assets_wins_PPP,assets,mrn,Overall,42.1350773054879,40.8115881911845,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p1_assets_wins_PPP,assets,leung_py,Direct,322.715806020729,89.5675688595379,TRUE,Leung (2025) max sandwich,
+eligible,2,p1_assets_wins_PPP,assets,leung_py,Indirect,-136.20387202107,187.0027128921,TRUE,Leung (2025) max sandwich,
+eligible,2,p1_assets_wins_PPP,assets,leung_py,Total,186.511933999659,185.686465626167,TRUE,Leung (2025) max sandwich,
+eligible,2,p1_assets_wins_PPP,assets,leung_py,Overall,14.2901091784853,77.5829438554451,TRUE,Leung (2025) max sandwich,
+eligible,2,h1_10_housevalue_wins_PPP,housing,iptw,Direct,443.251535297566,46.5740080600421,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h1_10_housevalue_wins_PPP,housing,iptw,Indirect,-4.11492169671544,82.2437567393523,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h1_10_housevalue_wins_PPP,housing,iptw,Total,439.13661360085,80.6928902759916,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h1_10_housevalue_wins_PPP,housing,iptw,Overall,125.529711299334,72.4312430782814,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h1_10_housevalue_wins_PPP,housing,mrn,Direct,402.570422218374,47.6321504279667,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h1_10_housevalue_wins_PPP,housing,mrn,Indirect,38.4486324207286,51.883102401191,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h1_10_housevalue_wins_PPP,housing,mrn,Total,441.019054639103,45.6768703521771,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h1_10_housevalue_wins_PPP,housing,mrn,Overall,161.786931881951,46.8025190489981,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h1_10_housevalue_wins_PPP,housing,leung_py,Direct,443.251535297566,46.3459736140628,TRUE,Leung (2025) max sandwich,
+eligible,2,h1_10_housevalue_wins_PPP,housing,leung_py,Indirect,-4.11492169671556,140.951462453715,TRUE,Leung (2025) max sandwich,
+eligible,2,h1_10_housevalue_wins_PPP,housing,leung_py,Total,439.136613600851,139.921973000552,TRUE,Leung (2025) max sandwich,
+eligible,2,h1_10_housevalue_wins_PPP,housing,leung_py,Overall,125.529711299334,66.5541506664016,TRUE,Leung (2025) max sandwich,
+eligible,2,h1_11_landvalue_wins_PPP,land,iptw,Direct,-127.701590794668,913.28682983655,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h1_11_landvalue_wins_PPP,land,iptw,Indirect,-115.207970173319,891.676481687236,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h1_11_landvalue_wins_PPP,land,iptw,Total,-242.909560967987,569.397597039459,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h1_11_landvalue_wins_PPP,land,iptw,Overall,-200.476225417566,445.132842546937,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,h1_11_landvalue_wins_PPP,land,mrn,Direct,183.376294756373,454.384389759001,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h1_11_landvalue_wins_PPP,land,mrn,Indirect,256.436869738926,413.946738461029,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h1_11_landvalue_wins_PPP,land,mrn,Total,439.813164495299,256.702440187589,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h1_11_landvalue_wins_PPP,land,mrn,Overall,282.622334540201,236.981272841071,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,h1_11_landvalue_wins_PPP,land,leung_py,Direct,-127.701590794668,907.702420122359,TRUE,Leung (2025) max sandwich,
+eligible,2,h1_11_landvalue_wins_PPP,land,leung_py,Indirect,-115.207970173318,1172.75173606004,TRUE,Leung (2025) max sandwich,
+eligible,2,h1_11_landvalue_wins_PPP,land,leung_py,Total,-242.909560967986,1023.28665660434,TRUE,Leung (2025) max sandwich,
+eligible,2,h1_11_landvalue_wins_PPP,land,leung_py,Overall,-200.476225417564,444.508002364231,TRUE,Leung (2025) max sandwich,
+eligible,2,p3_totincome_wins_PPP,income,iptw,Direct,408.054191779562,132.228448091019,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p3_totincome_wins_PPP,income,iptw,Indirect,7.43991678200246,118.605382795736,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p3_totincome_wins_PPP,income,iptw,Total,415.494108561565,138.079801751975,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p3_totincome_wins_PPP,income,iptw,Overall,225.104133392249,90.9472730199619,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p3_totincome_wins_PPP,income,mrn,Direct,97.908148386626,70.8792741362569,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p3_totincome_wins_PPP,income,mrn,Indirect,62.2113990244996,60.1189856850941,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p3_totincome_wins_PPP,income,mrn,Total,160.119547411126,71.1300465550949,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p3_totincome_wins_PPP,income,mrn,Overall,84.6291113131308,53.9155497029559,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p3_totincome_wins_PPP,income,leung_py,Direct,408.054191779562,130.712311940299,TRUE,Leung (2025) max sandwich,
+eligible,2,p3_totincome_wins_PPP,income,leung_py,Indirect,7.43991678200257,202.065918185593,TRUE,Leung (2025) max sandwich,
+eligible,2,p3_totincome_wins_PPP,income,leung_py,Total,415.494108561565,211.767248243941,TRUE,Leung (2025) max sandwich,
+eligible,2,p3_totincome_wins_PPP,income,leung_py,Overall,225.104133392248,90.4402898256769,TRUE,Leung (2025) max sandwich,
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,iptw,Direct,-33.4865439212625,19.803222394096,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,iptw,Indirect,17.9172230831387,25.2646610789504,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,iptw,Total,-15.5693208381238,18.0773545058266,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,iptw,Overall,-1.57840779252896,16.8318076074335,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,mrn,Direct,1.8071659066262,10.9215870131231,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,mrn,Indirect,-9.73903497479029,11.556701411014,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,mrn,Total,-7.93186906816409,10.2102971806366,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,mrn,Overall,-6.53312818266979,9.16297368918194,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Direct,-33.4865439212626,17.3139578160776,TRUE,Leung (2025) max sandwich,
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Indirect,17.9172230831388,31.710848948352,TRUE,Leung (2025) max sandwich,
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Total,-15.5693208381238,30.0639617393232,TRUE,Leung (2025) max sandwich,
+eligible,2,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Overall,-1.57840779252903,15.089060693166,TRUE,Leung (2025) max sandwich,
+eligible,2,tottaxpaid_all_wins_PPP,tax,iptw,Direct,0.5706989482561,1.91021046320568,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,tottaxpaid_all_wins_PPP,tax,iptw,Indirect,-4.07700555521291,3.54755542590693,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,tottaxpaid_all_wins_PPP,tax,iptw,Total,-3.50630660695681,3.2915041270492,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,tottaxpaid_all_wins_PPP,tax,iptw,Overall,-5.41527322281935,2.41651372671141,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,tottaxpaid_all_wins_PPP,tax,mrn,Direct,0.177917619654465,1.89430833970541,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,tottaxpaid_all_wins_PPP,tax,mrn,Indirect,1.14846292720977,2.3105295410268,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,tottaxpaid_all_wins_PPP,tax,mrn,Total,1.32638054686424,1.93014338680616,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,tottaxpaid_all_wins_PPP,tax,mrn,Overall,-0.862844654331212,1.44029740545234,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,tottaxpaid_all_wins_PPP,tax,leung_py,Direct,0.570698948256101,1.88448461485377,TRUE,Leung (2025) max sandwich,
+eligible,2,tottaxpaid_all_wins_PPP,tax,leung_py,Indirect,-4.0770055552129,6.2530663782682,TRUE,Leung (2025) max sandwich,
+eligible,2,tottaxpaid_all_wins_PPP,tax,leung_py,Total,-3.5063066069568,6.21480334596851,TRUE,Leung (2025) max sandwich,
+eligible,2,tottaxpaid_all_wins_PPP,tax,leung_py,Overall,-5.41527322281936,2.40148081749742,TRUE,Leung (2025) max sandwich,
+eligible,2,totprofit_wins_PPP,profits,iptw,Direct,105.523059109333,72.7514393209047,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,totprofit_wins_PPP,profits,iptw,Indirect,-6.09823541921293,84.9271994086768,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,totprofit_wins_PPP,profits,iptw,Total,99.4248236901198,77.7348036805014,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,totprofit_wins_PPP,profits,iptw,Overall,37.914308412356,67.7766978612944,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,totprofit_wins_PPP,profits,mrn,Direct,19.9118420382761,45.8556872743951,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,totprofit_wins_PPP,profits,mrn,Indirect,15.9811788195804,39.6640538261173,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,totprofit_wins_PPP,profits,mrn,Total,35.8930208578565,37.7796601647382,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,totprofit_wins_PPP,profits,mrn,Overall,6.38970185920488,28.502607300053,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,totprofit_wins_PPP,profits,leung_py,Direct,105.523059109333,68.2542110449598,TRUE,Leung (2025) max sandwich,
+eligible,2,totprofit_wins_PPP,profits,leung_py,Indirect,-6.09823541921281,138.115431980023,TRUE,Leung (2025) max sandwich,
+eligible,2,totprofit_wins_PPP,profits,leung_py,Total,99.4248236901197,130.240058186124,TRUE,Leung (2025) max sandwich,
+eligible,2,totprofit_wins_PPP,profits,leung_py,Overall,37.9143084123559,63.6688105063288,TRUE,Leung (2025) max sandwich,
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,iptw,Direct,241.869643110374,96.707696365662,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,iptw,Indirect,13.5673738044857,76.0100819515382,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,iptw,Total,255.43701691486,98.7666916056839,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,iptw,Overall,148.229908251019,67.9290842335792,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,mrn,Direct,49.3661484521825,56.7922973734565,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,mrn,Indirect,56.0324691253371,47.1966064072588,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,mrn,Total,105.39861757752,57.6921296398598,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,mrn,Overall,74.6003058748569,40.3806873271011,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,leung_py,Direct,241.869643110374,96.6992361923042,TRUE,Leung (2025) max sandwich,
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,leung_py,Indirect,13.5673738044856,129.010553429014,TRUE,Leung (2025) max sandwich,
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,leung_py,Total,255.43701691486,143.578762680339,TRUE,Leung (2025) max sandwich,
+eligible,2,p3_3_wageearnings_wins_PPP,earnings,leung_py,Overall,148.229908251019,66.7567528485886,TRUE,Leung (2025) max sandwich,
+nonelig,1,p2_consumption_wins_PPP,consumption,iptw,Direct,259.122143726586,218.052068106797,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p2_consumption_wins_PPP,consumption,iptw,Indirect,47.8525012117088,240.415385641752,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p2_consumption_wins_PPP,consumption,iptw,Total,306.974644938295,176.104179331272,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p2_consumption_wins_PPP,consumption,iptw,Overall,203.036371558164,150.757158355603,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p2_consumption_wins_PPP,consumption,mrn,Direct,140.314829085508,126.537938234512,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p2_consumption_wins_PPP,consumption,mrn,Indirect,166.8369280502,118.143706360052,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p2_consumption_wins_PPP,consumption,mrn,Total,307.151757135708,109.920612650578,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p2_consumption_wins_PPP,consumption,mrn,Overall,172.415658251111,71.8197993193399,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p2_consumption_wins_PPP,consumption,leung_py,Direct,259.122143726588,207.779695361416,TRUE,Leung (2025) max sandwich,
+nonelig,1,p2_consumption_wins_PPP,consumption,leung_py,Indirect,47.8525012117088,330.890714006868,TRUE,Leung (2025) max sandwich,
+nonelig,1,p2_consumption_wins_PPP,consumption,leung_py,Total,306.974644938297,282.850416080561,TRUE,Leung (2025) max sandwich,
+nonelig,1,p2_consumption_wins_PPP,consumption,leung_py,Overall,203.036371558164,147.120823654792,TRUE,Leung (2025) max sandwich,
+nonelig,1,nondurables_exp_wins_PPP,non-durable,iptw,Direct,248.157310641891,195.484178679501,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,nondurables_exp_wins_PPP,non-durable,iptw,Indirect,35.2966683793479,224.563137516983,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,nondurables_exp_wins_PPP,non-durable,iptw,Total,283.453979021238,169.907522834878,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,nondurables_exp_wins_PPP,non-durable,iptw,Overall,179.71169835026,146.220539510633,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,nondurables_exp_wins_PPP,non-durable,mrn,Direct,135.824587107206,120.171299540471,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,nondurables_exp_wins_PPP,non-durable,mrn,Indirect,153.638640133555,114.26563373269,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,nondurables_exp_wins_PPP,non-durable,mrn,Total,289.463227240761,104.248102989596,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,nondurables_exp_wins_PPP,non-durable,mrn,Overall,165.052283397427,69.0190858666791,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,nondurables_exp_wins_PPP,non-durable,leung_py,Direct,248.157310641894,186.187683921831,TRUE,Leung (2025) max sandwich,
+nonelig,1,nondurables_exp_wins_PPP,non-durable,leung_py,Indirect,35.2966683793484,317.680154935878,TRUE,Leung (2025) max sandwich,
+nonelig,1,nondurables_exp_wins_PPP,non-durable,leung_py,Total,283.453979021242,278.348087893332,TRUE,Leung (2025) max sandwich,
+nonelig,1,nondurables_exp_wins_PPP,non-durable,leung_py,Overall,179.711698350261,143.673736331876,TRUE,Leung (2025) max sandwich,
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,iptw,Direct,135.396019240825,101.620606074406,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,iptw,Indirect,12.3489850419969,121.431097475181,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,iptw,Total,147.745004282822,83.6468868666285,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,iptw,Overall,98.0987630931097,74.68915548861,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,mrn,Direct,73.5239782173796,72.0947698459571,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,mrn,Indirect,69.6958648731377,62.1168889997591,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,mrn,Total,143.219843090517,61.5238291622993,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,mrn,Overall,83.0342883125109,38.1832955056431,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Direct,135.396019240827,101.619901254927,TRUE,Leung (2025) max sandwich,
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Indirect,12.3489850419978,163.932020018606,TRUE,Leung (2025) max sandwich,
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Total,147.745004282825,138.291051867694,TRUE,Leung (2025) max sandwich,
+nonelig,1,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Overall,98.0987630931099,74.6703069581308,TRUE,Leung (2025) max sandwich,
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Direct,-1.07522780829966,10.9243085821573,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Indirect,2.77631956572293,10.4357079764917,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Total,1.70109175742327,10.0472640762882,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Overall,4.09284531879428,7.63287927991307,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Direct,4.84731232774248,4.74628207257774,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Indirect,-2.17927994664493,5.19488646279561,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Total,2.66803238109756,5.39501559336088,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Overall,1.74969026498056,3.87091961849656,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Direct,-1.07522780829963,10.837722944911,TRUE,Leung (2025) max sandwich,
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Indirect,2.77631956572295,16.2559275914712,TRUE,Leung (2025) max sandwich,
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Total,1.70109175742332,15.8261389130499,TRUE,Leung (2025) max sandwich,
+nonelig,1,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Overall,4.09284531879428,7.25657565707678,TRUE,Leung (2025) max sandwich,
+nonelig,1,durables_exp_wins_PPP,durable,iptw,Direct,16.1422598285784,22.5633894446927,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,durables_exp_wins_PPP,durable,iptw,Indirect,7.14772952723268,21.8157565322994,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,durables_exp_wins_PPP,durable,iptw,Total,23.2899893558111,15.830609026714,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,durables_exp_wins_PPP,durable,iptw,Overall,19.0666641962375,12.4562830272477,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,durables_exp_wins_PPP,durable,mrn,Direct,3.65684453349605,12.3810418334468,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,durables_exp_wins_PPP,durable,mrn,Indirect,5.97194523283378,9.17606110355692,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,durables_exp_wins_PPP,durable,mrn,Total,9.62878976632982,10.2451926416909,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,durables_exp_wins_PPP,durable,mrn,Overall,2.30794094277058,6.41877599754438,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,durables_exp_wins_PPP,durable,leung_py,Direct,16.1422598285785,22.5632590869791,TRUE,Leung (2025) max sandwich,
+nonelig,1,durables_exp_wins_PPP,durable,leung_py,Indirect,7.14772952723272,27.1863095923428,TRUE,Leung (2025) max sandwich,
+nonelig,1,durables_exp_wins_PPP,durable,leung_py,Total,23.2899893558112,22.6661891883695,TRUE,Leung (2025) max sandwich,
+nonelig,1,durables_exp_wins_PPP,durable,leung_py,Overall,19.0666641962375,12.4520538129906,TRUE,Leung (2025) max sandwich,
+nonelig,1,p1_assets_wins_PPP,assets,iptw,Direct,133.932434897802,211.310016282613,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p1_assets_wins_PPP,assets,iptw,Indirect,80.4646960482983,203.685679697682,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p1_assets_wins_PPP,assets,iptw,Total,214.397130946101,137.367788496165,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p1_assets_wins_PPP,assets,iptw,Overall,122.757961159112,130.646104158304,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p1_assets_wins_PPP,assets,mrn,Direct,124.169261396659,100.861903995162,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p1_assets_wins_PPP,assets,mrn,Indirect,-40.5467540914278,66.2687371977962,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p1_assets_wins_PPP,assets,mrn,Total,83.6225073052308,98.7693950593389,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p1_assets_wins_PPP,assets,mrn,Overall,5.77942953031561,58.4726169538455,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p1_assets_wins_PPP,assets,leung_py,Direct,133.932434897803,201.082878175878,TRUE,Leung (2025) max sandwich,
+nonelig,1,p1_assets_wins_PPP,assets,leung_py,Indirect,80.4646960482992,258.166162500191,TRUE,Leung (2025) max sandwich,
+nonelig,1,p1_assets_wins_PPP,assets,leung_py,Total,214.397130946102,203.586901332655,TRUE,Leung (2025) max sandwich,
+nonelig,1,p1_assets_wins_PPP,assets,leung_py,Overall,122.757961159114,126.365208950844,TRUE,Leung (2025) max sandwich,
+nonelig,1,h1_10_housevalue_wins_PPP,housing,iptw,Direct,667.5921282641,496.166909366976,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h1_10_housevalue_wins_PPP,housing,iptw,Indirect,-183.104065175273,537.111999295741,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h1_10_housevalue_wins_PPP,housing,iptw,Total,484.488063088827,481.819882769973,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h1_10_housevalue_wins_PPP,housing,iptw,Overall,256.989545871569,373.51080509188,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h1_10_housevalue_wins_PPP,housing,mrn,Direct,240.295734563173,244.209790076815,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h1_10_housevalue_wins_PPP,housing,mrn,Indirect,-102.014847287987,195.102484368756,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h1_10_housevalue_wins_PPP,housing,mrn,Total,138.280887275185,291.069736442449,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h1_10_housevalue_wins_PPP,housing,mrn,Overall,-18.2394727703691,193.794046361297,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h1_10_housevalue_wins_PPP,housing,leung_py,Direct,667.592128264104,496.163957779032,TRUE,Leung (2025) max sandwich,
+nonelig,1,h1_10_housevalue_wins_PPP,housing,leung_py,Indirect,-183.10406517527,800.311592208524,TRUE,Leung (2025) max sandwich,
+nonelig,1,h1_10_housevalue_wins_PPP,housing,leung_py,Total,484.488063088834,764.29708386907,TRUE,Leung (2025) max sandwich,
+nonelig,1,h1_10_housevalue_wins_PPP,housing,leung_py,Overall,256.989545871572,359.321118443703,TRUE,Leung (2025) max sandwich,
+nonelig,1,h1_11_landvalue_wins_PPP,land,iptw,Direct,1243.01064574363,982.365674143828,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h1_11_landvalue_wins_PPP,land,iptw,Indirect,-800.91159181762,956.163990651589,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h1_11_landvalue_wins_PPP,land,iptw,Total,442.099053926011,934.3741178482,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h1_11_landvalue_wins_PPP,land,iptw,Overall,376.954019886544,740.018904614108,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,h1_11_landvalue_wins_PPP,land,mrn,Direct,553.490711626837,492.818368095172,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h1_11_landvalue_wins_PPP,land,mrn,Indirect,-48.7319536159603,360.657921824568,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h1_11_landvalue_wins_PPP,land,mrn,Total,504.758758010877,451.922973369593,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h1_11_landvalue_wins_PPP,land,mrn,Overall,297.383472758566,263.499349885139,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,h1_11_landvalue_wins_PPP,land,leung_py,Direct,1243.01064574364,967.636000908362,TRUE,Leung (2025) max sandwich,
+nonelig,1,h1_11_landvalue_wins_PPP,land,leung_py,Indirect,-800.911591817616,1407.29295951495,TRUE,Leung (2025) max sandwich,
+nonelig,1,h1_11_landvalue_wins_PPP,land,leung_py,Total,442.099053926021,1433.5128417145,TRUE,Leung (2025) max sandwich,
+nonelig,1,h1_11_landvalue_wins_PPP,land,leung_py,Overall,376.954019886546,717.058233048457,TRUE,Leung (2025) max sandwich,
+nonelig,1,p3_totincome_wins_PPP,income,iptw,Direct,132.387327209177,195.061255329983,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p3_totincome_wins_PPP,income,iptw,Indirect,149.804272908927,227.939258775094,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p3_totincome_wins_PPP,income,iptw,Total,282.191600118104,178.183214813648,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p3_totincome_wins_PPP,income,iptw,Overall,203.159520476971,158.307152278241,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p3_totincome_wins_PPP,income,mrn,Direct,47.8154931243478,121.701384011869,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p3_totincome_wins_PPP,income,mrn,Indirect,143.430488199446,96.7912417639543,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p3_totincome_wins_PPP,income,mrn,Total,191.245981323794,96.9692307696552,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p3_totincome_wins_PPP,income,mrn,Overall,154.502397816499,57.9150378636033,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p3_totincome_wins_PPP,income,leung_py,Direct,132.387327209178,194.947967369211,TRUE,Leung (2025) max sandwich,
+nonelig,1,p3_totincome_wins_PPP,income,leung_py,Indirect,149.804272908927,277.113429835304,TRUE,Leung (2025) max sandwich,
+nonelig,1,p3_totincome_wins_PPP,income,leung_py,Total,282.191600118105,241.568450809978,TRUE,Leung (2025) max sandwich,
+nonelig,1,p3_totincome_wins_PPP,income,leung_py,Overall,203.159520476969,156.472570210606,TRUE,Leung (2025) max sandwich,
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,iptw,Direct,-7.24425110624597,37.6432053140519,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,iptw,Indirect,10.1537444460484,34.3100495866388,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,iptw,Total,2.9094933398024,21.7116595923297,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,iptw,Overall,9.46548770051177,18.3467867978867,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,mrn,Direct,-7.64677923541083,20.7948993240393,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,mrn,Indirect,5.17151436985293,13.3162601733252,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,mrn,Total,-2.4752648655579,15.7254930163001,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,mrn,Overall,0.430370297539383,9.1841802761589,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Direct,-7.24425110624591,37.6429829082201,TRUE,Leung (2025) max sandwich,
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Indirect,10.1537444460485,41.5484094867144,TRUE,Leung (2025) max sandwich,
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Total,2.90949333980254,31.9005199966589,TRUE,Leung (2025) max sandwich,
+nonelig,1,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Overall,9.46548770051189,17.7527209346268,TRUE,Leung (2025) max sandwich,
+nonelig,1,tottaxpaid_all_wins_PPP,tax,iptw,Direct,1.52625849134641,3.65587098458197,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,tottaxpaid_all_wins_PPP,tax,iptw,Indirect,3.38808755397617,4.33189178993973,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,tottaxpaid_all_wins_PPP,tax,iptw,Total,4.91434604532258,2.82413566011072,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,tottaxpaid_all_wins_PPP,tax,iptw,Overall,0.704617908153615,3.7036828140781,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,tottaxpaid_all_wins_PPP,tax,mrn,Direct,1.57200715882549,2.23974311572293,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,tottaxpaid_all_wins_PPP,tax,mrn,Indirect,1.92643677351308,2.34293772400014,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,tottaxpaid_all_wins_PPP,tax,mrn,Total,3.49844393233857,1.77443151368993,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,tottaxpaid_all_wins_PPP,tax,mrn,Overall,1.26011031721396,1.7143455300136,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,tottaxpaid_all_wins_PPP,tax,leung_py,Direct,1.52625849134642,3.65586368652308,TRUE,Leung (2025) max sandwich,
+nonelig,1,tottaxpaid_all_wins_PPP,tax,leung_py,Indirect,3.38808755397616,4.85507637612843,TRUE,Leung (2025) max sandwich,
+nonelig,1,tottaxpaid_all_wins_PPP,tax,leung_py,Total,4.91434604532259,4.08971885896388,TRUE,Leung (2025) max sandwich,
+nonelig,1,tottaxpaid_all_wins_PPP,tax,leung_py,Overall,0.704617908153601,3.47693729999126,TRUE,Leung (2025) max sandwich,
+nonelig,1,totprofit_wins_PPP,profits,iptw,Direct,134.428975539249,95.1904400628329,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,totprofit_wins_PPP,profits,iptw,Indirect,59.2375661161543,96.1213237617561,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,totprofit_wins_PPP,profits,iptw,Total,193.666541655403,89.8000856983751,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,totprofit_wins_PPP,profits,iptw,Overall,82.821138325388,65.8443084695237,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,totprofit_wins_PPP,profits,mrn,Direct,33.3386275798083,64.0712617530726,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,totprofit_wins_PPP,profits,mrn,Indirect,27.4870078062703,42.1206929625771,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,totprofit_wins_PPP,profits,mrn,Total,60.8256353860786,48.2708622286811,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,totprofit_wins_PPP,profits,mrn,Overall,30.835881654113,28.3261587718363,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,totprofit_wins_PPP,profits,leung_py,Direct,134.42897553925,95.1853618312675,TRUE,Leung (2025) max sandwich,
+nonelig,1,totprofit_wins_PPP,profits,leung_py,Indirect,59.2375661161543,144.056357705863,TRUE,Leung (2025) max sandwich,
+nonelig,1,totprofit_wins_PPP,profits,leung_py,Total,193.666541655404,139.911359251956,TRUE,Leung (2025) max sandwich,
+nonelig,1,totprofit_wins_PPP,profits,leung_py,Overall,82.8211383253882,60.431236678824,TRUE,Leung (2025) max sandwich,
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,iptw,Direct,18.361014872051,136.965951461076,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,iptw,Indirect,52.3035395130769,161.775872932097,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,iptw,Total,70.6645543851279,118.036582165243,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,iptw,Overall,85.7992067047343,108.530883937647,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",354
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,mrn,Direct,20.5848497144897,88.8887876629368,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,mrn,Indirect,116.361985363953,75.488601819089,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,mrn,Total,136.946835078443,67.7024577866597,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,mrn,Overall,120.524962834218,44.6582439770055,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,leung_py,Direct,18.3610148720515,135.373724418983,TRUE,Leung (2025) max sandwich,
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,leung_py,Indirect,52.3035395130773,200.503866219787,TRUE,Leung (2025) max sandwich,
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,leung_py,Total,70.6645543851288,167.319161644284,TRUE,Leung (2025) max sandwich,
+nonelig,1,p3_3_wageearnings_wins_PPP,earnings,leung_py,Overall,85.7992067047345,107.302018198926,TRUE,Leung (2025) max sandwich,
+nonelig,2,p2_consumption_wins_PPP,consumption,iptw,Direct,856.266632980679,187.339567602013,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p2_consumption_wins_PPP,consumption,iptw,Indirect,-406.511643832884,332.371449251791,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p2_consumption_wins_PPP,consumption,iptw,Total,449.754989147794,247.344001832627,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p2_consumption_wins_PPP,consumption,iptw,Overall,219.729237538052,223.984102747587,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p2_consumption_wins_PPP,consumption,mrn,Direct,253.719070188776,240.966546072666,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p2_consumption_wins_PPP,consumption,mrn,Indirect,233.180655059289,302.870191380336,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p2_consumption_wins_PPP,consumption,mrn,Total,486.899725248065,159.095588869107,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p2_consumption_wins_PPP,consumption,mrn,Overall,312.226374786041,151.034193950845,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p2_consumption_wins_PPP,consumption,leung_py,Direct,856.266632980678,186.944340846795,TRUE,Leung (2025) max sandwich,
+nonelig,2,p2_consumption_wins_PPP,consumption,leung_py,Indirect,-406.511643832884,473.401011405793,TRUE,Leung (2025) max sandwich,
+nonelig,2,p2_consumption_wins_PPP,consumption,leung_py,Total,449.754989147794,442.276666294733,TRUE,Leung (2025) max sandwich,
+nonelig,2,p2_consumption_wins_PPP,consumption,leung_py,Overall,219.729237538049,206.957170630997,TRUE,Leung (2025) max sandwich,
+nonelig,2,nondurables_exp_wins_PPP,non-durable,iptw,Direct,820.066814062312,178.826089503591,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,nondurables_exp_wins_PPP,non-durable,iptw,Indirect,-387.810494874154,308.348887498461,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,nondurables_exp_wins_PPP,non-durable,iptw,Total,432.256319188159,232.773116424153,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,nondurables_exp_wins_PPP,non-durable,iptw,Overall,210.769513338948,204.96344693788,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,nondurables_exp_wins_PPP,non-durable,mrn,Direct,253.049547513971,225.607725362051,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,nondurables_exp_wins_PPP,non-durable,mrn,Indirect,210.258413364715,285.958425444992,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,nondurables_exp_wins_PPP,non-durable,mrn,Total,463.307960878686,142.940376096832,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,nondurables_exp_wins_PPP,non-durable,mrn,Overall,294.224688250861,140.391791842761,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,nondurables_exp_wins_PPP,non-durable,leung_py,Direct,820.066814062312,178.826089503591,TRUE,Leung (2025) max sandwich,
+nonelig,2,nondurables_exp_wins_PPP,non-durable,leung_py,Indirect,-387.810494874153,447.306210206085,TRUE,Leung (2025) max sandwich,
+nonelig,2,nondurables_exp_wins_PPP,non-durable,leung_py,Total,432.256319188159,419.932595984937,TRUE,Leung (2025) max sandwich,
+nonelig,2,nondurables_exp_wins_PPP,non-durable,leung_py,Overall,210.769513338948,189.97797478552,TRUE,Leung (2025) max sandwich,
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,iptw,Direct,515.45402157655,85.1519686010816,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,iptw,Indirect,-275.192331794314,152.494701999215,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,iptw,Total,240.261689782235,127.649083904056,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,iptw,Overall,61.7404092544221,111.510784970893,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,mrn,Direct,149.162378077036,130.38606844265,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,mrn,Indirect,61.9204201176799,150.543287196012,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,mrn,Total,211.082798194716,75.0895746852903,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,mrn,Overall,117.597735360044,76.0384956362491,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Direct,515.454021576549,75.3231405396021,TRUE,Leung (2025) max sandwich,
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Indirect,-275.192331794314,225.440723304531,TRUE,Leung (2025) max sandwich,
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Total,240.261689782235,220.382464600756,TRUE,Leung (2025) max sandwich,
+nonelig,2,h2_1_foodcons_12mth_wins_PPP,food,leung_py,Overall,61.7404092544216,105.344827607959,TRUE,Leung (2025) max sandwich,
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Direct,9.45831412909656,12.8036816770248,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Indirect,-3.63080575555533,12.2202929119614,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Total,5.82750837354124,11.1756258060887,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,iptw,Overall,5.07713613899195,8.41222185951594,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Direct,12.8284681711997,6.9796973294028,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Indirect,-0.236517470014956,9.65779548653631,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Total,12.5919507011848,9.78333821415163,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,mrn,Overall,7.79809752713953,8.57048989993683,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Direct,9.45831412909655,12.5585302513498,TRUE,Leung (2025) max sandwich,
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Indirect,-3.63080575555533,19.2284921945802,TRUE,Leung (2025) max sandwich,
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Total,5.82750837354122,18.5790926766949,TRUE,Leung (2025) max sandwich,
+nonelig,2,h2_3_temptgoods_12_wins_PPP,temptation,leung_py,Overall,5.07713613899194,8.33439783446036,TRUE,Leung (2025) max sandwich,
+nonelig,2,durables_exp_wins_PPP,durable,iptw,Direct,32.3711563488621,24.0339566175493,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,durables_exp_wins_PPP,durable,iptw,Indirect,-16.0947487636914,31.0632438690275,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,durables_exp_wins_PPP,durable,iptw,Total,16.2764075851707,25.1155304974516,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,durables_exp_wins_PPP,durable,iptw,Overall,8.66270369141316,21.6644818651619,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,durables_exp_wins_PPP,durable,mrn,Direct,4.80986842978113,23.3279027887749,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,durables_exp_wins_PPP,durable,mrn,Indirect,8.35585982793688,19.0486650070314,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,durables_exp_wins_PPP,durable,mrn,Total,13.165728257718,13.6562134444031,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,durables_exp_wins_PPP,durable,mrn,Overall,8.02580660804619,10.3306335967408,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,durables_exp_wins_PPP,durable,leung_py,Direct,32.3711563488621,20.5714608777592,TRUE,Leung (2025) max sandwich,
+nonelig,2,durables_exp_wins_PPP,durable,leung_py,Indirect,-16.0947487636914,41.2990291877231,TRUE,Leung (2025) max sandwich,
+nonelig,2,durables_exp_wins_PPP,durable,leung_py,Total,16.2764075851707,40.1544046233208,TRUE,Leung (2025) max sandwich,
+nonelig,2,durables_exp_wins_PPP,durable,leung_py,Overall,8.66270369141313,19.8532297282448,TRUE,Leung (2025) max sandwich,
+nonelig,2,p1_assets_wins_PPP,assets,iptw,Direct,209.076147478676,175.410714806955,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p1_assets_wins_PPP,assets,iptw,Indirect,-13.7906994778448,256.817724068578,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p1_assets_wins_PPP,assets,iptw,Total,195.285448000831,164.472319183691,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p1_assets_wins_PPP,assets,iptw,Overall,62.1440318607433,175.099184783041,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p1_assets_wins_PPP,assets,mrn,Direct,150.413150445508,157.603422460499,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p1_assets_wins_PPP,assets,mrn,Indirect,93.8712571077244,131.967641210257,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p1_assets_wins_PPP,assets,mrn,Total,244.284407553233,100.070154958879,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p1_assets_wins_PPP,assets,mrn,Overall,141.512970092562,80.6543883073546,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p1_assets_wins_PPP,assets,leung_py,Direct,209.076147478675,169.77070623354,TRUE,Leung (2025) max sandwich,
+nonelig,2,p1_assets_wins_PPP,assets,leung_py,Indirect,-13.7906994778443,321.399235555546,TRUE,Leung (2025) max sandwich,
+nonelig,2,p1_assets_wins_PPP,assets,leung_py,Total,195.285448000831,268.880405115671,TRUE,Leung (2025) max sandwich,
+nonelig,2,p1_assets_wins_PPP,assets,leung_py,Overall,62.144031860742,151.002799055065,TRUE,Leung (2025) max sandwich,
+nonelig,2,h1_10_housevalue_wins_PPP,housing,iptw,Direct,950.194995886092,360.843719813596,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h1_10_housevalue_wins_PPP,housing,iptw,Indirect,-478.270963052833,1049.27029060041,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h1_10_housevalue_wins_PPP,housing,iptw,Total,471.924032833259,1024.6620182367,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h1_10_housevalue_wins_PPP,housing,iptw,Overall,-28.2114604035069,708.543283494007,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h1_10_housevalue_wins_PPP,housing,mrn,Direct,474.537817282054,434.913603341764,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h1_10_housevalue_wins_PPP,housing,mrn,Indirect,358.526976590183,387.38707235993,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h1_10_housevalue_wins_PPP,housing,mrn,Total,833.064793872237,393.57874144223,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h1_10_housevalue_wins_PPP,housing,mrn,Overall,602.75213261574,326.411346703777,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h1_10_housevalue_wins_PPP,housing,leung_py,Direct,950.194995886092,360.840856296001,TRUE,Leung (2025) max sandwich,
+nonelig,2,h1_10_housevalue_wins_PPP,housing,leung_py,Indirect,-478.270963052833,1785.88397178265,TRUE,Leung (2025) max sandwich,
+nonelig,2,h1_10_housevalue_wins_PPP,housing,leung_py,Total,471.924032833259,1803.42826112517,TRUE,Leung (2025) max sandwich,
+nonelig,2,h1_10_housevalue_wins_PPP,housing,leung_py,Overall,-28.211460403505,668.805515397088,TRUE,Leung (2025) max sandwich,
+nonelig,2,h1_11_landvalue_wins_PPP,land,iptw,Direct,2123.47583909364,1358.3703247726,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h1_11_landvalue_wins_PPP,land,iptw,Indirect,-847.722177935599,1317.89500242027,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h1_11_landvalue_wins_PPP,land,iptw,Total,1275.75366115805,1435.61101643756,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h1_11_landvalue_wins_PPP,land,iptw,Overall,634.990496032136,1087.66957700584,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,h1_11_landvalue_wins_PPP,land,mrn,Direct,1095.51610864679,710.239864847272,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h1_11_landvalue_wins_PPP,land,mrn,Indirect,-555.214051911284,738.621198026756,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h1_11_landvalue_wins_PPP,land,mrn,Total,540.302056735502,686.621710940207,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h1_11_landvalue_wins_PPP,land,mrn,Overall,363.818811183487,559.663377458555,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,h1_11_landvalue_wins_PPP,land,leung_py,Direct,2123.47583909364,1138.87280748645,TRUE,Leung (2025) max sandwich,
+nonelig,2,h1_11_landvalue_wins_PPP,land,leung_py,Indirect,-847.722177935597,2028.8730976512,TRUE,Leung (2025) max sandwich,
+nonelig,2,h1_11_landvalue_wins_PPP,land,leung_py,Total,1275.75366115805,2035.07608110685,TRUE,Leung (2025) max sandwich,
+nonelig,2,h1_11_landvalue_wins_PPP,land,leung_py,Overall,634.990496032131,1046.40828847421,TRUE,Leung (2025) max sandwich,
+nonelig,2,p3_totincome_wins_PPP,income,iptw,Direct,444.415542202713,343.958433813314,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p3_totincome_wins_PPP,income,iptw,Indirect,-74.8904317307611,267.084888779977,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p3_totincome_wins_PPP,income,iptw,Total,369.525110471952,199.34990061007,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p3_totincome_wins_PPP,income,iptw,Overall,190.513675846261,135.203162912579,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p3_totincome_wins_PPP,income,mrn,Direct,126.974758650015,170.64258974773,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p3_totincome_wins_PPP,income,mrn,Indirect,227.764986877305,190.700719800016,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p3_totincome_wins_PPP,income,mrn,Total,354.73974552732,103.33004647405,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p3_totincome_wins_PPP,income,mrn,Overall,257.868082277201,95.9263599979974,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p3_totincome_wins_PPP,income,leung_py,Direct,444.415542202713,342.761788871168,TRUE,Leung (2025) max sandwich,
+nonelig,2,p3_totincome_wins_PPP,income,leung_py,Indirect,-74.8904317307606,301.173563135401,TRUE,Leung (2025) max sandwich,
+nonelig,2,p3_totincome_wins_PPP,income,leung_py,Total,369.525110471952,272.623256459474,TRUE,Leung (2025) max sandwich,
+nonelig,2,p3_totincome_wins_PPP,income,leung_py,Overall,190.513675846261,128.562911636608,TRUE,Leung (2025) max sandwich,
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,iptw,Direct,-23.1343292773283,42.8730565038329,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,iptw,Indirect,44.7515478706819,47.4696446860117,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,iptw,Total,21.6172185933536,28.2393515876299,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,iptw,Overall,21.1639848612253,28.1258526159872,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,mrn,Direct,-18.8741737285853,34.6415201508173,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,mrn,Indirect,27.3548668445036,23.7162446993934,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,mrn,Total,8.48069311591826,19.6051986116112,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,mrn,Overall,12.8339981378148,11.868445966573,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Direct,-23.1343292773282,42.8726736861507,TRUE,Leung (2025) max sandwich,
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Indirect,44.7515478706819,61.2285955351417,TRUE,Leung (2025) max sandwich,
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Total,21.6172185933537,47.8847042404894,TRUE,Leung (2025) max sandwich,
+nonelig,2,p11_6_nettransfers_wins2_PPP,transfers,leung_py,Overall,21.1639848612253,28.113789979684,TRUE,Leung (2025) max sandwich,
+nonelig,2,tottaxpaid_all_wins_PPP,tax,iptw,Direct,1.92757456838628,5.18042470305531,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,tottaxpaid_all_wins_PPP,tax,iptw,Indirect,0.817070410109121,6.28226555785768,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,tottaxpaid_all_wins_PPP,tax,iptw,Total,2.7446449784954,4.29618268541904,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,tottaxpaid_all_wins_PPP,tax,iptw,Overall,0.701346725195108,3.95933530641294,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,tottaxpaid_all_wins_PPP,tax,mrn,Direct,2.62115065899919,3.97492291013599,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,tottaxpaid_all_wins_PPP,tax,mrn,Indirect,3.57641052499072,4.85016148670408,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,tottaxpaid_all_wins_PPP,tax,mrn,Total,6.19756118398991,2.40865545136862,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,tottaxpaid_all_wins_PPP,tax,mrn,Overall,2.81627303572647,2.68825979933372,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,tottaxpaid_all_wins_PPP,tax,leung_py,Direct,1.92757456838627,4.91722477430539,TRUE,Leung (2025) max sandwich,
+nonelig,2,tottaxpaid_all_wins_PPP,tax,leung_py,Indirect,0.817070410109121,7.71625941769922,TRUE,Leung (2025) max sandwich,
+nonelig,2,tottaxpaid_all_wins_PPP,tax,leung_py,Total,2.74464497849539,6.78306056089815,TRUE,Leung (2025) max sandwich,
+nonelig,2,tottaxpaid_all_wins_PPP,tax,leung_py,Overall,0.701346725195098,3.53522802537479,TRUE,Leung (2025) max sandwich,
+nonelig,2,totprofit_wins_PPP,profits,iptw,Direct,272.549281002675,197.616328941659,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,totprofit_wins_PPP,profits,iptw,Indirect,-173.057978661255,154.931578588077,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,totprofit_wins_PPP,profits,iptw,Total,99.4913023414195,110.625128597673,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,totprofit_wins_PPP,profits,iptw,Overall,-12.4568350595591,76.3929289353149,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,totprofit_wins_PPP,profits,mrn,Direct,84.1378618281207,103.60825468918,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,totprofit_wins_PPP,profits,mrn,Indirect,43.9970853859082,80.2542637212562,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,totprofit_wins_PPP,profits,mrn,Total,128.134947214029,61.4988934100817,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,totprofit_wins_PPP,profits,mrn,Overall,72.9886834475834,38.9183915290931,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,totprofit_wins_PPP,profits,leung_py,Direct,272.549281002675,196.800274409099,TRUE,Leung (2025) max sandwich,
+nonelig,2,totprofit_wins_PPP,profits,leung_py,Indirect,-173.057978661255,169.217547282682,TRUE,Leung (2025) max sandwich,
+nonelig,2,totprofit_wins_PPP,profits,leung_py,Total,99.4913023414197,151.676093762489,TRUE,Leung (2025) max sandwich,
+nonelig,2,totprofit_wins_PPP,profits,leung_py,Overall,-12.4568350595595,74.1672238294798,TRUE,Leung (2025) max sandwich,
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,iptw,Direct,176.793661858152,123.084566403429,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,iptw,Indirect,54.1725891572483,151.154546746979,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,iptw,Total,230.9662510154,137.275470627373,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,iptw,Overall,155.533575012964,104.21150718269,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",153
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,mrn,Direct,46.3739081632098,108.384692327662,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,mrn,Indirect,150.135297157331,146.779842757444,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,mrn,Total,196.50920532054,104.438509037868,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,mrn,Overall,151.336038683154,101.095148376968,TRUE,"Sigma1: Loewner-max, Bernoulli randomization (Theorem 5.4)",653
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,leung_py,Direct,176.793661858152,122.624200743691,TRUE,Leung (2025) max sandwich,
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,leung_py,Indirect,54.1725891572485,255.399053506031,TRUE,Leung (2025) max sandwich,
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,leung_py,Total,230.9662510154,247.632292028141,TRUE,Leung (2025) max sandwich,
+nonelig,2,p3_3_wageearnings_wins_PPP,earnings,leung_py,Overall,155.533575012963,103.528275521912,TRUE,Leung (2025) max sandwich,

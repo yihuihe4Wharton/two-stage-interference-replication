@@ -1,0 +1,13 @@
+.DS_Store
+.Rhistory
+.Rapp.history
+.Rproj.user/
+*.rds
+*.log
+
+# Raw empirical data (download separately; see case_study/DATA.md)
+case_study/data/*
+!case_study/data/.gitkeep
+
+# Optional cluster logs
+simulation/logs/

@@ -1,0 +1,2 @@
+n,n_sims,prob1,prob0,distC,probC,seed,output,erdos_prop,cluster_regime
+500,2000,0.5,0.2,binom,0.7,123,crn_binom,1,0.6666666667
